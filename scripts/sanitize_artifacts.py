@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Redact secrets, emails, and machine-local usernames from acceptance artifacts."""
+"""Redact secrets, emails, and machine-local usernames from local run dumps."""
 
 from __future__ import annotations
 

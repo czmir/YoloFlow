@@ -24,7 +24,7 @@ CI runs the same on GitHub Actions (CPU PyTorch, pinned `backend/requirements.tx
 
 - Keep changes focused; avoid drive-by refactors.
 - Training behavior changes often touch AGPL-licensed Ultralytics — document user-visible impact in the PR.
-- Do not commit weights, datasets, SQLite DBs, or local acceptance dumps under `data/`.
+- Do not commit weights, datasets, SQLite DBs, or local run dumps under `data/`.
 
 ## Security
 
