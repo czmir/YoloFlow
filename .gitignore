@@ -47,3 +47,12 @@ data/*.db
 # OS
 .DS_Store
 Thumbs.db
+
+# Private / owner docs (keep in personal archive only)
+docs/owner-tech-guide*.md
+docs/release-acceptance*.md
+docs/acceptance-artifacts/
+docs/*.bundle
+docs/*-acceptance-artifacts.zip
+*.bundle
+yoloflow-obsidian-private.zip
