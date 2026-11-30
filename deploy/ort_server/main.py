@@ -1,4 +1,4 @@
-"""Standalone ONNX Runtime inference microservice (YF-7)."""
+"""Standalone ONNX Runtime inference microservice."""
 
 from __future__ import annotations
 

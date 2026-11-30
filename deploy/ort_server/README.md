@@ -1,4 +1,4 @@
-# YoloFlow ORT inference service (YF-7)
+# YoloFlow ORT inference service
 
 Lightweight FastAPI wrapper around an Ultralytics-loadable `.onnx` model.
 

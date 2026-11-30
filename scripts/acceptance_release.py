@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Release acceptance: real dataset + model, pause/resume, tiled vs full, ORT, optional E2E."""
+"""Release smoke: real dataset + model, pause/resume, tiled vs full, ORT, optional E2E."""
 
 from __future__ import annotations
 

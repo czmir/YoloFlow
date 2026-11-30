@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""YF-1 acceptance: import COCO128, train on CPU, export ONNX, compare inference."""
+"""Smoke: import COCO128, train on CPU, export ONNX, compare inference."""
 
 from __future__ import annotations
 

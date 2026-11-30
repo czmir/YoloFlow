@@ -48,7 +48,7 @@ data/*.db
 .DS_Store
 Thumbs.db
 
-# Private / owner docs (keep in personal archive only)
+# Previously removed local-only docs; do not re-add
 docs/owner-tech-guide*.md
 docs/release-acceptance*.md
 docs/acceptance-artifacts/

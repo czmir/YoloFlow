@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v0.2.0 acceptance: independent-split VOC eval + full vs tiled comparison."""
+"""v0.2.0 smoke: independent-split VOC eval + full vs tiled comparison."""
 
 from __future__ import annotations
 

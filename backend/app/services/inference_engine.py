@@ -164,7 +164,7 @@ def infer_tiled_detailed(
     backend: str = "pytorch",
     nms_iou: float = 0.5,
 ) -> tuple[InferenceResponse, dict]:
-    """Tiled infer plus pre/post-NMS duplicate stats for acceptance tables."""
+    """Tiled infer plus pre/post-NMS duplicate stats."""
     img = _read_image(image_path)
     h, w = img.shape[:2]
     model = YOLO(str(weights), task="detect")

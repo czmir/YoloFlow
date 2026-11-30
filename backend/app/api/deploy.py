@@ -7,7 +7,7 @@ router = APIRouter(prefix="/deploy", tags=["deploy"])
 
 @router.get("/status")
 def deploy_status() -> dict:
-    """Skeleton deployment service — ONNX Runtime serving hooks land in YF-7."""
+    """Status of the optional ONNX Runtime sidecar and pointers to inference endpoints."""
     return {
         "service": "yoloflow-inference",
         "status": "skeleton",
